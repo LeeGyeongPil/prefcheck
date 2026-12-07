@@ -6,6 +6,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-07
+
+### Security
+- Bump locked `filelock` 4.2.10 to 4.3.3 (fixes GHSA-69rv-9gxw-r2jh, GHSA-gvhc-qmqx-22pq, GHSA-jcf5-mpj4-xfg8).
+
 ## [0.1.2] - 2026-11-27
 
 ### Fixed
